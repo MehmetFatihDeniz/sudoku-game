@@ -34,7 +34,7 @@ namespace sudokuApplication
             buttonBitir.Enabled = false;
             button2.Enabled = false;
         }
-        *
+        
         private void btnBasla_Click(object sender, EventArgs e)
         {
 
@@ -55,13 +55,13 @@ namespace sudokuApplication
             labelZorluk.Text = comboBox1.Text;
             timer1.Start();
             Temizle();
-            btnBasla.Text = "YEN›DEN BAﬁLA";
+            btnBasla.Text = "YEN√ùDEN BA√ûLA";
             buttonBitir.Enabled = true;
 
             if (comboBox1.Text == "")
             {
-                MessageBox.Show("L¸tfen zorluk seÁiniz.");
-                btnBasla.Text = "BAﬁLA";
+                MessageBox.Show("L√ºtfen zorluk se√ßiniz.");
+                btnBasla.Text = "BA√ûLA";
                 timer1.Stop();
                 labelSure.Text = "00";
             }
@@ -180,7 +180,7 @@ namespace sudokuApplication
             int sure = Convert.ToInt32(labelSure.Text);
             if (sure < 60)
             {
-                DialogResult result = MessageBox.Show("Oyununuz " + sure.ToString() + " saniye s¸rd¸..! «˝k˝˛ yapmak ister misiniz?", "Onay", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                DialogResult result = MessageBox.Show("Oyununuz " + sure.ToString() + " saniye s√ºrd√º..! √á√Ωk√Ω√æ yapmak ister misiniz?", "Onay", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
                 if (result == DialogResult.Yes)
                 {
                     Application.Exit();
@@ -192,7 +192,7 @@ namespace sudokuApplication
             }
             else
             {
-                DialogResult result = MessageBox.Show("Oyununuz " + (sure / 60).ToString() + " dakika " + (sure % 60).ToString() + " saniye s¸rd¸..! «˝k˝˛ yapmak ister misiniz?", "Onay", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+                DialogResult result = MessageBox.Show("Oyununuz " + (sure / 60).ToString() + " dakika " + (sure % 60).ToString() + " saniye s√ºrd√º..! √á√Ωk√Ω√æ yapmak ister misiniz?", "Onay", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
                 if (result == DialogResult.Yes)
                 {
                     Application.Exit();
